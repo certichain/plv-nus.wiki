@@ -6,7 +6,7 @@ This collection of wiki pages and references is dedicated to the Reading Group m
 
 Feel free to contribute with your own suggestions and/or volunteer with a talk! 
 
-To suggest a talk, please, get in touch with [Ilya](mailto:ilya.sergey@yale-nus.edu.sg) or [Andreea](andreeac@comp.nus.edu.sg).
+To suggest a talk, please, get in touch with [Ilya](mailto:ilya.sergey@yale-nus.edu.sg) or [Andreea](mailto:andreeac@comp.nus.edu.sg).
 
 ## Meetings and Topics
 
