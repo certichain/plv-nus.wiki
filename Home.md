@@ -1,14 +1,14 @@
-Welcome to the **PLV@NUS** reading club!
+Welcome to the **PLV@NUS** club!
 
-This collection of wiki pages and references is dedicated to the Reading Group meetings on the subject of Programming Languages and Verification.
+This collection of wiki pages and references is dedicated to the Interest Group meetings on the subject of Programming Languages and Verification.
 
-## The Purpose of the Reading Group
+## The Purpose of the Meetings
 
 The goal of the group is to establish the synergy between multiple SoC researchers working in different areas related to design and implementation of programming languages, and verification. Of interest are also such topics as program synthesis, repair, static analysis, type systems and logics, as well as their applications to security, privacy, algorithms and ML. 
 
 ### Kinds of Talks to Give
 
-A typical talk takes rought 1 hour, including a Q&A session. The following types of talks are welcomed:
+A typical talk takes roughly 1 hour, including a Q&A session. The following types of talks are welcomed:
 
 * Paper-based talks, focused on presenting the speaker's own work or some paper they have read and would like to discuss. The paper is announced in advance, so the others would have a chance to read it before the meeting. 
 * Work-in-Progress talks, dedicated to discussing some promising, but not yet published work.
