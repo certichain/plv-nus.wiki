@@ -1,10 +1,10 @@
 Welcome to the **PLV@NUS** club!
 
-This collection of wiki pages and references is dedicated to the Interest Group meetings on the subject of Programming Languages and Verification.
+This collection of wiki pages and references is dedicated to the Interest Group seminars on the subject of Programming Languages and Verification.
 
-## The Purpose of the Meetings
+## The Purpose of the Seminars
 
-The goal of the group is to establish the synergy between multiple SoC researchers working in different areas related to design and implementation of programming languages, and verification. Of interest are also such topics as program synthesis, repair, static analysis, type systems and logics, as well as their applications to security, privacy, algorithms and ML. 
+The goal of such meetings is to strengthen the synergy between multiple SoC researchers working in different areas related to design and implementation of programming languages, and verification. Of particular interest are such topics as program synthesis, repair, static analysis, type systems and logics, as well as their applications to security, privacy, algorithms and ML. 
 
 ### Kinds of Talks to Give
 
@@ -14,7 +14,7 @@ A typical talk takes roughly 1 hour, including a Q&A session. The following type
 * Work-in-Progress talks, dedicated to discussing some promising, but not yet published work.
 * Practice talks for conferences and workshops. As those are usually short, we can have 2-3 talks in a single session.
 * Trip reports --- a collection of 3-5 short summaries of the conference talks recently attended by the speaker
-* Invited talks by the guests of the group
+* Invited talks by the guests of the department
 
 More suggestions are welcome!
 
