@@ -18,6 +18,14 @@ A typical talk takes roughly 1 hour, including a Q&A session. The following type
 
 More suggestions are welcome!
 
+## Meetings and Topics
+
+### Spring 2020 - Upcoming Meetings
+
+| Date | Time | Location | Presenter | Paper(s) | Misc | 
+|:----:|:----:|:--------:|:---------:|:-----:|:----:|
+| 29 Jan | 12:00 | COM2-04-02 | Aquinas Hobor | [A Functional Proof Pearl: Inverting the Ackermann Hierarchy](https://dl.acm.org/doi/pdf/10.1145/3372885.3373837) |
+
 ### Contributing with a Talk
 
 Feel free to contribute with your own suggestions and/or volunteer with a talk! 
@@ -30,14 +38,7 @@ To suggest a talk, please, get in touch with [Ilya](https://ilyasergey.net/) or 
 * [How to give a great research talk](https://www.microsoft.com/en-us/research/academic-program/give-great-research-talk/) by Simon Peyton Jones
 
 
-## Meetings and Topics
 
-### Spring 2020 - Upcoming Meetings
-
-**TBA**
-
-| Date | Time | Location | Presenter | Paper(s) | Misc | 
-|:----:|:----:|:--------:|:---------:|:-----:|:----:|
 
 ## Some Papers to Read
 
