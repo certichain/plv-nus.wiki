@@ -24,7 +24,7 @@ More suggestions are welcome!
 
 | Date | Time | Location | Presenter | Paper(s) |
 |:----:|:----:|:--------:|:---------:|:-----:|
-| 29 Jan | 12:00 | COM2-04-02 | Aquinas Hobor | [A Functional Proof Pearl: Inverting the Ackermann Hierarchy](https://dl.acm.org/doi/pdf/10.1145/3372885.3373837) |
+| 29/01 | 12:00 | COM2-04-02 | Aquinas Hobor | [A Functional Proof Pearl: Inverting the Ackermann Hierarchy](https://dl.acm.org/doi/pdf/10.1145/3372885.3373837) |
 
 ### Contributing with a Talk
 
