@@ -16,18 +16,19 @@ More suggestions are welcome!
 
 ## Meeting Schedule
 
-### Spring 2020 - Upcoming Meetings (most recent first)
+### Spring 2020 - Upcoming Meetings
 
 | Date | Time | Location | Presenter | Paper(s) |
 |:----:|:----:|:--------:|:---------:|:-----:|
-| 25/03 | 12:15 | COM2-04-02 | TBA | TBA |
-| 18/03 | 12:15 | COM2-04-02 | TBA | TBA |
-| 11/03 | 12:15 | COM2-04-02 | TBA | TBA |
-| 04/03 | 12:15 | COM2-04-02 | TBA | TBA |
-| 26/02 | 12:15 | COM2-04-02 | TBA | TBA |
-| 12/02 | 12:15 | COM2-04-02 | Sangharatna Godboley | [Optimal MC/DC Test Case Generation](https://2019.icse-conferences.org/details/icse-2019-Posters/36/Optimal-MC-DC-Test-Case-Generation) |
-| 05/02 | 12:15 | COM1-03-19 | Toàn Nguyễn Thanh | Rinser: Concise Explanations in Static Analysis Driven Code Reviews |
 | 29/01 | 12:15 | COM2-04-02 | Aquinas Hobor | [A Functional Proof Pearl: Inverting the Ackermann Hierarchy](https://dl.acm.org/doi/pdf/10.1145/3372885.3373837) |
+| 05/02 | 12:15 | COM1-03-19 | Toàn Nguyễn Thanh | Rinser: Concise Explanations in Static Analysis Driven Code Reviews |
+| 12/02 | 12:15 | COM2-04-02 | Sangharatna Godboley | [Optimal MC/DC Test Case Generation](https://2019.icse-conferences.org/details/icse-2019-Posters/36/Optimal-MC-DC-Test-Case-Generation) |
+| 19/02 | 12:15 | COM2-04-02 | TBA | TBA |
+| 26/02 | 12:15 | COM2-04-02 | TBA | TBA |
+| 04/03 | 12:15 | COM2-04-02 | TBA | TBA |
+| 11/03 | 12:15 | COM2-04-02 | TBA | TBA |
+| 18/03 | 12:15 | COM2-04-02 | TBA | TBA |
+| 25/03 | 12:15 | COM2-04-02 | TBA | TBA |
 
 ### Contributing with a Talk
 
