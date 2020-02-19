@@ -18,17 +18,20 @@ More suggestions are welcome!
 
 ### Spring 2020 - Upcoming Meetings
 
-| Date | Time | Location | Presenter | Paper(s) |
-|:----:|:----:|:--------:|:---------:|:-----:|
-| 29/01 | 12:15 | COM2-04-02 | Aquinas Hobor | [A Functional Proof Pearl: Inverting the Ackermann Hierarchy](https://dl.acm.org/doi/pdf/10.1145/3372885.3373837) |
-| 05/02 | 12:15 | COM1-03-19 | Toàn Nguyễn Thanh | Rinser: Concise Explanations in Static Analysis Driven Code Reviews |
-| 12/02 | 12:15 | COM2-04-02 | Sangharatna Godboley | [Optimal MC/DC Test Case Generation](https://2019.icse-conferences.org/details/icse-2019-Posters/36/Optimal-MC-DC-Test-Case-Generation) |
-| 19/02 | 12:15 | COM2-04-02 | TBA | TBA |
-| 26/02 | 12:15 | COM2-04-02 | TBA | TBA |
-| 04/03 | 12:15 | COM2-04-02 | TBA | TBA |
-| 11/03 | 12:15 | COM2-04-02 | TBA | TBA |
-| 18/03 | 12:15 | COM2-04-02 | TBA | TBA |
-| 25/03 | 12:15 | COM2-04-02 | TBA | TBA |
+The talks usually take place on Wednesdays. Pizzas and drinks are served in COM2-04-01 at noon, and the talks are starting around 12:25 at COM2-04-02.
+
+| Date | Presenter | Paper(s) |
+|:----:|:---------:|:-----:|
+| 29/01 |Aquinas Hobor | [A Functional Proof Pearl: Inverting the Ackermann Hierarchy](https://dl.acm.org/doi/pdf/10.1145/3372885.3373837) |
+| 05/02 |Toàn Nguyễn Thanh | Rinser: Concise Explanations in Static Analysis Driven Code Reviews |
+| 12/02 | Sangharatna Godboley | [Optimal MC/DC Test Case Generation](https://2019.icse-conferences.org/details/icse-2019-Posters/36/Optimal-MC-DC-Test-Case-Generation) |
+| 19/02 | Ilya Sergey | [Incorrectness Logic](https://dl.acm.org/doi/10.1145/3371078) |
+| 26/02 | Yahui Song | TBA |
+| 04/03 | TBA | TBA |
+| 11/03 | TBA | TBA |
+| 18/03 | TBA | TBA |
+| 25/03 | TBA | TBA |
+
 
 ### Contributing with a Talk
 
