@@ -58,7 +58,7 @@ To bootstrap the meetings, here are some papers we could read and discuss. Pleas
 
 ### Logics, Verification, and Mechanisation
 
-* [Incorrectness Logic](http://www0.cs.ucl.ac.uk/staff/p.ohearn/papers/IncorrectnessLogic.pdf)
+* ~[Incorrectness Logic](http://www0.cs.ucl.ac.uk/staff/p.ohearn/papers/IncorrectnessLogic.pdf)~
 * [Interaction Trees: Representing Recursive and Impure Programs in Coq](https://arxiv.org/pdf/1906.00046.pdf)
 * [A Probabilistic Separation Logic](https://dl.acm.org/doi/pdf/10.1145/3371123?download=true)
 
