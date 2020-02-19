@@ -25,7 +25,7 @@ The talks usually take place on Wednesdays. Pizzas and drinks are served in COM2
 | 29/01 |Aquinas Hobor | [A Functional Proof Pearl: Inverting the Ackermann Hierarchy](https://dl.acm.org/doi/pdf/10.1145/3372885.3373837) |
 | 05/02 |Toàn Nguyễn Thanh | Rinser: Concise Explanations in Static Analysis Driven Code Reviews |
 | 12/02 | Sangharatna Godboley | [Optimal MC/DC Test Case Generation](https://2019.icse-conferences.org/details/icse-2019-Posters/36/Optimal-MC-DC-Test-Case-Generation) |
-| 19/02 | Ilya Sergey | [Incorrectness Logic](https://dl.acm.org/doi/10.1145/3371078) |
+| 19/02 | Ilya Sergey | [Incorrectness Logic](https://dl.acm.org/doi/10.1145/3371078) (by Peter O'Hearn) |
 | 26/02 | Yahui Song | TBA |
 | 04/03 | TBA | TBA |
 | 11/03 | TBA | TBA |
