@@ -19,6 +19,10 @@ The talks usually take place on Wednesdays. Pizzas and drinks are served in COM2
 | 11/03 | TBA | TBA |
 | 18/03 | TBA | TBA |
 | 25/03 | TBA | TBA |
+| 01/04 | TBA | TBA |
+| 08/04 | TBA | TBA |
+| 15/04 | TBA | TBA |
+| 22/04 | TBA | TBA |
 
 ### Kinds of Talks to Give
 
