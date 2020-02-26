@@ -17,7 +17,7 @@ The talks usually take place on Wednesdays. Pizzas and drinks are served in COM2
 | 26/02 | Yahui Song | [Tvide: Automated Temporal Verification of Integrated Dependent Effects](http://loris-5.d2.comp.nus.edu.sg/Effect/TR.pdf) |
 | 04/03 | TBA | TBA |
 | 11/03 | TBA | TBA |
-| 18/03 | TBA | TBA |
+| 18/03 | postdoc candidate | TBA |
 | 25/03 | TBA | TBA |
 | 01/04 | TBA | TBA |
 | 08/04 | TBA | TBA |
