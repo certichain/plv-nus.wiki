@@ -8,7 +8,7 @@ The seminar series are aimed at strengthening the synergy between multiple NUS S
 
 The talks usually take place on Wednesdays. Pizzas and drinks are served in COM2-04-01 at noon, and the talks are starting around 12:25 at COM2-04-02.
 
-| Date | Presenter | Paper(s) |
+| Date | Presenter | Talk Title |
 |:----:|:---------:|:-----:|
 | 29/01 |Aquinas Hobor | [A Functional Proof Pearl: Inverting the Ackermann Hierarchy](https://dl.acm.org/doi/pdf/10.1145/3372885.3373837) |
 | 05/02 |Toàn Nguyễn Thanh | Rinser: Concise Explanations in Static Analysis Driven Code Reviews |
