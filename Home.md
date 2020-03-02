@@ -15,7 +15,7 @@ The talks usually take place on Wednesdays. Pizzas and drinks are served in COM2
 | 12/02 | Sangharatna Godboley | [Optimal MC/DC Test Case Generation](https://2019.icse-conferences.org/details/icse-2019-Posters/36/Optimal-MC-DC-Test-Case-Generation) |
 | 19/02 | Ilya Sergey | [Incorrectness Logic](https://dl.acm.org/doi/10.1145/3371078) (by Peter O'Hearn) |
 | 26/02 | Yahui Song | [Tvide: Automated Temporal Verification of Integrated Dependent Effects](http://loris-5.d2.comp.nus.edu.sg/Effect/TR.pdf) |
-| 04/03 | TBA | TBA |
+| 04/03 | Kuldeep Meel | Towards Verifying AI Systems: Testing of Samplers |
 | 11/03 | TBA | TBA |
 | 18/03 | postdoc candidate | TBA |
 | 25/03 | TBA | TBA |
