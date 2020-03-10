@@ -18,7 +18,7 @@ The talks usually take place on Wednesdays. Pizzas and drinks are served in COM2
 | 26/02 (Talk 2) | Martin Henz | Source Academy, what's in it for you |
 | 04/03 | Kuldeep Meel | Towards Verifying AI Systems: Testing of Samplers |
 | 11/03 | Ivan Beschastnikh | Compiling Distributed System Models into Implementations |
-| 18/03 | PL/SE postdoc candidate | TBA |
+| 18/03 | Yutaka Nagashima | TBA |
 | 25/03 | Teodora Băluţă | TBA |
 | 01/04 | TBA | TBA |
 | 08/04 | TBA | TBA |
