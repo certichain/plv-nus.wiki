@@ -19,12 +19,8 @@ The talks usually take place on Wednesdays. Pizzas and drinks are served in COM2
 | 04/03 | Kuldeep Meel | Towards Verifying AI Systems: Testing of Samplers |
 | 11/03 | Ivan Beschastnikh | Compiling Distributed System Models into Implementations |
 | 18/03 | Yutaka Nagashima | Automating proof by induction in Isabelle/HOL using domain-specific languages |
-| 25/03 | Teodora Băluţă | Quantitative Verification and Its Security Applications |
-| 01/04 | TBA | TBA |
-| 08/04 | TBA | TBA |
-| 15/04 | TBA | TBA |
-| 22/04 | TBA | TBA |
 
+The remaining meetings in Spring 2020 are cancelled to avoid unnecessary risks of exposing the attendees to COVID-19. Seminar series will continue in Autumn 2020.
 
 ### Kinds of Talks to Give
 
