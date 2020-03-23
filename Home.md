@@ -4,7 +4,11 @@ The seminar series are aimed at strengthening the synergy between multiple NUS S
 
 ## Meeting Schedule
 
-### Spring 2020 - Upcoming Meetings
+### Fall 2020
+
+TBA
+
+### Spring 2020
 
 The talks usually take place on Wednesdays. Pizzas and drinks are served in COM2-04-01 at noon, and the talks are starting around 12:25 at COM2-04-02.
 
