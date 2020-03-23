@@ -20,7 +20,7 @@ The talks usually take place on Wednesdays. Pizzas and drinks are served in COM2
 | 11/03 | Ivan Beschastnikh | Compiling Distributed System Models into Implementations |
 | 18/03 | Yutaka Nagashima | Automating proof by induction in Isabelle/HOL using domain-specific languages |
 
-The remaining meetings in Spring 2020 are cancelled to avoid unnecessary risks of exposing the attendees to COVID-19. Seminar series will continue in Autumn 2020.
+_**The remaining meetings in Spring 2020 are cancelled to avoid unnecessary risks of exposing the attendees to COVID-19. Seminar series will continue in Autumn 2020.**_
 
 ### Kinds of Talks to Give
 
