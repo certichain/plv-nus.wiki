@@ -42,7 +42,7 @@ More suggestions are welcome!
 
 Feel free to contribute with your own suggestions and/or volunteer with a talk! 
 
-To suggest a talk, please, get in touch with [Ilya](https://ilyasergey.net/) or [Andreea](https://www.comp.nus.edu.sg/~andreeac/).
+To suggest a talk, please, get in touch with [Abhishek](https://sites.google.com/view/dr-abhishek-tiwari/home) or [Gao Xiang](https://www.comp.nus.edu.sg/~gaoxiang/).
 
 ### On Giving Research Talks
 
