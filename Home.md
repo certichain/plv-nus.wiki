@@ -6,7 +6,13 @@ The seminar series are aimed at strengthening the synergy between multiple NUS S
 
 ### Fall 2020
 
-TBA
+The talks will take place (virtually) on Wednesdays. Check the announcements in the PLV mailing list for the Zoom link.
+
+| Date | Presenter | Talk Title |
+|:----:|:---------:|:-----:|
+| 09/09 | Martin Henz | [SICP JS: Ketchup on Caviar?](https://icfp20.sigplan.org/details/scheme-2020-papers/8/SICP-JS-Ketchup-on-Caviar-) |
+| 16/09 | George Pîrlea | TBA |
+
 
 ### Spring 2020
 
