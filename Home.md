@@ -24,8 +24,8 @@ The talks usually take place on Wednesdays. Pizzas and drinks are served in COM2
 | 05/02 |Toàn Nguyễn Thanh | Rinser: Concise Explanations in Static Analysis Driven Code Reviews |
 | 12/02 | Sangharatna Godboley | [Optimal MC/DC Test Case Generation](https://2019.icse-conferences.org/details/icse-2019-Posters/36/Optimal-MC-DC-Test-Case-Generation) |
 | 19/02 | Ilya Sergey | [Incorrectness Logic](https://dl.acm.org/doi/10.1145/3371078) |
-| 26/02 (Talk 1) | Yahui Song  | [Tvide: Automated Temporal Verification of Integrated Dependent Effects](http://loris-5.d2.comp.nus.edu.sg/Effect/TR.pdf) |
-| 26/02 (Talk 2) | Martin Henz | Source Academy, what's in it for you |
+| 26/02 (1) | Yahui Song  | [Tvide: Automated Temporal Verification of Integrated Dependent Effects](http://loris-5.d2.comp.nus.edu.sg/Effect/TR.pdf) |
+| 26/02 (2) | Martin Henz | Source Academy, what's in it for you |
 | 04/03 | Kuldeep Meel | Towards Verifying AI Systems: Testing of Samplers |
 | 11/03 | Ivan Beschastnikh | Compiling Distributed System Models into Implementations |
 | 18/03 | Yutaka Nagashima | Automating proof by induction in Isabelle/HOL using domain-specific languages |
