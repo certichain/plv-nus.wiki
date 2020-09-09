@@ -6,7 +6,7 @@ The seminar series are aimed at strengthening the synergy between multiple NUS S
 
 ### Fall 2020
 
-The talks will take place (virtually) on Wednesdays. Check the announcements in the PLV mailing list for the Zoom link.
+The talks will take place (virtually) on Wednesdays, 11am SGT. Check the announcements in the PLV mailing list for the Zoom link.
 
 | Date | Presenter | Talk Title |
 |:----:|:---------:|:-----:|
