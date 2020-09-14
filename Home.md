@@ -13,7 +13,7 @@ The talks will take place (virtually) on Wednesdays, 11am SGT. Check the announc
 | 09/09 | Martin Henz | [SICP JS: Ketchup on Caviar?](https://icfp20.sigplan.org/details/scheme-2020-papers/8/SICP-JS-Ketchup-on-Caviar-) |
 | 16/09 | George Pîrlea | CoSplit: Practical Smart Contract Sharding with Static Program Analysis |
 | 23/09 | Teodora Baluta | TBA |
-| 30/09 | Zhen Dong |Time-travel Testing of Android Apps (https://2020.icse-conferences.org/details/icse-2020-papers/67/Time-travel-Testing-of-Android-Apps) |
+| 30/09 | Zhen Dong | [Time-travel Testing of Android Apps] (https://2020.icse-conferences.org/details/icse-2020-papers/67/Time-travel-Testing-of-Android-Apps) |
 | 14/10 | Andreea Costea | ROBoSuSLik: [Concise Read-Only Specifications for Better Synthesis of Programs with Pointers](https://arxiv.org/abs/2001.10723)|
 
 ### Spring 2020
