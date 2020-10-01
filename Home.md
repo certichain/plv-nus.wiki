@@ -14,6 +14,7 @@ The talks will take place (virtually) on Wednesdays, 11am SGT. Check the announc
 | 16/09 | George Pîrlea | CoSplit: Practical Smart Contract Sharding with Static Program Analysis |
 | 23/09 | Teodora Baluta | Towards Dynamic Oracle-guided Synthesis of Abstractions for Deep Neural Networks |
 | 30/09 | Zhen Dong | [Time-travel Testing of Android Apps](https://2020.icse-conferences.org/details/icse-2020-papers/67/Time-travel-Testing-of-Android-Apps) |
+| 07/10 | Priyanka Golia | [Manthan: A Data-Driven Approach for Boolean Function Synthesis](https://link.springer.com/chapter/10.1007/978-3-030-53291-8_31) |
 | 14/10 | Andreea Costea | ROBoSuSLik: [Concise Read-Only Specifications for Better Synthesis of Programs with Pointers](https://arxiv.org/abs/2001.10723)|
 
 ### Spring 2020
