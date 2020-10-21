@@ -17,8 +17,8 @@ The talks will take place (virtually) on Wednesdays, 11am SGT. Check the announc
 | 07/10 | Priyanka Golia | [Manthan: A Data-Driven Approach for Boolean Function Synthesis](https://link.springer.com/chapter/10.1007/978-3-030-53291-8_31) |
 | 14/10 | Andreea Costea | ROBoSuSLik: [Concise Read-Only Specifications for Better Synthesis of Programs with Pointers](https://arxiv.org/abs/2001.10723)|
 | 21/10 | Aviral Goel (Northeastern University) | [On the Design, Implementation, and Use of Laziness in R](http://aviral.io/publications/on-the-design-implementation-and-use-of-laziness-in-r.pdf) |
-| 28/10 | Vacant Slot | TBA | 
-| 4/11 | Vacant Slot | TBA | 
+| 28/10 | vacant slot | TBA | 
+| 4/11 | vacant slot | TBA | 
 | 11/11 | Hila Peleg (UCSD) | TBA | 
 
 ### Spring 2020
