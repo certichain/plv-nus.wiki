@@ -18,11 +18,11 @@ The talks will take place (virtually) on Wednesdays, 11am SGT. Check the announc
 | 14/10 | Andreea Costea | ROBoSuSLik: [Concise Read-Only Specifications for Better Synthesis of Programs with Pointers](https://arxiv.org/abs/2001.10723)|
 | 21/10 | [Aviral Goel](http://aviral.io/) (NEU) | [On the Design, Implementation, and Use of Laziness in R](http://aviral.io/publications/on-the-design-implementation-and-use-of-laziness-in-r.pdf) |
 | 4/11 | [Linghui Luo](https://linghuiluo.github.io/) (Paderborn University) | TaintBench: Automatic Real-World Malware Benchmarking of Android Taint Analyses | 
-| 11/11 | [Hila Peleg](https://cseweb.ucsd.edu/~hpeleg/) (UCSD) | TBA | 
+| 11/11 | [Hila Peleg](https://cseweb.ucsd.edu/~hpeleg/) (UCSD) | Programmer Tools with Program Synthesis | 
 | 18/11 | <vacant slot> | TBA |
 | 25/11 | <vacant slot> | TBA |
 | 2/12 | <vacant slot> | TBA |
-| 9/12 | [KC Sivaramakrishnan ](https://kcsrk.info/) | Multicore OCaml |
+| 9/12 | [KC Sivaramakrishnan](https://kcsrk.info/) | Multicore OCaml |
 
 ### Spring 2020
 
