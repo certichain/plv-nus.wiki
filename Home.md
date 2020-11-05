@@ -22,7 +22,7 @@ The talks will take place (virtually) on Wednesdays, 11am SGT. Check the announc
 | 18/11 | <vacant slot> | TBA |
 | 25/11 | <vacant slot> | TBA |
 | 2/12 | <vacant slot> | TBA |
-| 9/12 | [KC Sivaramakrishnan](https://kcsrk.info/) | Multicore OCaml |
+| 9/12 | [KC Sivaramakrishnan](https://kcsrk.info/) (IIT Madras) | Multicore OCaml |
 
 ### Spring 2020
 
