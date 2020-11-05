@@ -20,6 +20,9 @@ The talks will take place (virtually) on Wednesdays, 11am SGT. Check the announc
 | 4/11 | [Linghui Luo](https://linghuiluo.github.io/) (Paderborn University) | TaintBench: Automatic Real-World Malware Benchmarking of Android Taint Analyses | 
 | 11/11 | [Hila Peleg](https://cseweb.ucsd.edu/~hpeleg/) (UCSD) | TBA | 
 | 18/11 | <vacant slot> | TBA |
+| 25/11 | <vacant slot> | TBA |
+| 2/12 | <vacant slot> | TBA |
+| 9/12 | [KC Sivaramakrishnan ](https://kcsrk.info/) | Multicore OCaml |
 
 ### Spring 2020
 
