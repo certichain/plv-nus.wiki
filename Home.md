@@ -19,9 +19,6 @@ The talks will take place (virtually) on Wednesdays, 11am SGT. Check the announc
 | 21/10 | [Aviral Goel](http://aviral.io/) (NEU) | [On the Design, Implementation, and Use of Laziness in R](http://aviral.io/publications/on-the-design-implementation-and-use-of-laziness-in-r.pdf) |
 | 4/11 | [Linghui Luo](https://linghuiluo.github.io/) (Paderborn University) | TaintBench: Automatic Real-World Malware Benchmarking of Android Taint Analyses | 
 | 11/11 | [Hila Peleg](https://cseweb.ucsd.edu/~hpeleg/) (UCSD) | Programmer Tools with Program Synthesis | 
-| 18/11 | <vacant slot> | TBA |
-| 25/11 | <vacant slot> | TBA |
-| 2/12 | <vacant slot> | TBA |
 | 9/12 | [KC Sivaramakrishnan](https://kcsrk.info/) (IIT Madras) | Multicore OCaml |
 
 ### Spring 2020
