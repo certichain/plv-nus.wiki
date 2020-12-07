@@ -20,6 +20,7 @@ The talks will take place (virtually) on Wednesdays, 11am SGT. Check the announc
 | 4/11 | [Linghui Luo](https://linghuiluo.github.io/) (Paderborn University) | TaintBench: Automatic Real-World Malware Benchmarking of Android Taint Analyses | 
 | 11/11 | [Hila Peleg](https://cseweb.ucsd.edu/~hpeleg/) (UCSD) | Programmer Tools with Program Synthesis | 
 | 9/12 | [KC Sivaramakrishnan](https://kcsrk.info/) (IIT Madras) | Multicore OCaml |
+| 16/12 | [Anshuman Mohan](https://anshumanmohan.github.io) | TBA |
 
 ### Spring 2020
 
